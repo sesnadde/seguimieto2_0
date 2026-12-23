@@ -21,6 +21,7 @@ Plataforma institucional que reúne en un solo sitio los instrumentos de seguimi
 │   │   └── SISTEMA_DE_DISENO.md  Paleta, tipografía, componentes y reglas de visualización
 │   └── README.md              Puesta en marcha y configuración del frontend
 ├── GUIA_DE_ACTUALIZACION.md   Cómo hacer y publicar cambios
+├── netlify.toml               Configuración de despliegue en Netlify
 └── README.md
 ```
 
@@ -50,6 +51,16 @@ Desde `frontend/`:
 | `npm run preview` | Sirve la compilación de producción |
 
 La compilación es una SPA: el servidor web debe responder `index.html` en cualquier ruta que no sea un archivo.
+
+## Despliegue en Netlify
+
+El archivo [netlify.toml](netlify.toml) ya contiene toda la configuración: compila desde `frontend/` con Node 22, publica `frontend/dist`, redirige todas las rutas a `index.html` y define encabezados de caché y seguridad.
+
+1. En Netlify: **Add new site → Import an existing project → GitHub** y elija `sesnadde/seguimieto2_0`.
+2. Deje los campos de compilación como los propone Netlify (los toma de `netlify.toml`) y pulse **Deploy**.
+3. Cada *push* a `main` publica una nueva versión; cada *pull request* genera una vista previa.
+
+Sin más configuración, el sitio funciona con datos de prueba. Para conectar los servicios reales, defina `VITE_DATA_SOURCE=supabase` y las demás variables `VITE_*` de [frontend/.env.example](frontend/.env.example) en **Site configuration → Environment variables** y vuelva a desplegar. Las variables `VITE_*` quedan incluidas en el código que descarga el navegador: nunca ponga ahí llaves privadas, solo la llave pública (*anon*) de Supabase.
 
 ## Documentación
 

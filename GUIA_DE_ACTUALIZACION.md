@@ -94,6 +94,8 @@ git push -u origin tipo/descripcion-corta
 - Mensajes de *commit* en español, en presente y con verbo al inicio: «Agrega…», «Corrige…», «Elimina…», «Actualiza…». Una idea por *commit*.
 - Abra una *pull request* hacia `main` en GitHub. En la descripción indique qué cambió, por qué y cómo lo verificó (capturas si es visual).
 - Fusione solo después de la revisión y con la verificación de la sección 4 en verde.
+- Netlify crea una vista previa de cada *pull request* (enlace en la propia PR): revísela antes de fusionar. Al fusionar en `main`, el sitio se publica solo.
+- Si una publicación sale mal, en Netlify abra **Deploys**, elija la versión anterior y pulse **Publish deploy** para regresar a ella mientras se corrige.
 
 ## 6. Documentación
 
@@ -104,6 +106,7 @@ Actualice la documentación en el mismo cambio que el código:
 | Rutas, permisos, módulos o contratos de backend | `frontend/docs/ARQUITECTURA.md` |
 | Colores, componentes, patrones de la portada o de gráficas | `frontend/docs/SISTEMA_DE_DISENO.md` |
 | Comandos, variables de entorno o requisitos | `frontend/README.md` y `frontend/.env.example` |
+| Compilación, redirecciones o encabezados del sitio | `netlify.toml` y la sección de despliegue del `README.md` |
 | Este flujo de trabajo | `GUIA_DE_ACTUALIZACION.md` |
 
 ## 7. Lista de comprobación

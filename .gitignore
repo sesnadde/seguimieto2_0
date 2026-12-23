@@ -34,3 +34,6 @@ desktop.ini
 Manual_Identidad_SNA_web_18_b.pdf
 logo_sna.png
 8_sna_blanco.png
+
+# Netlify CLI
+.netlify/
