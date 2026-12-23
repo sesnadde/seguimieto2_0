@@ -1,0 +1,36 @@
+# Dependencias
+node_modules/
+
+# Compilación y caché
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite/
+coverage/
+.eslintcache
+
+# Variables de entorno (solo se versiona .env.example)
+.env
+.env.*
+!.env.example
+*.local
+
+# Registros
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editores y sistema operativo
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Material de referencia local (no forma parte del código)
+Manual_Identidad_SNA_web_18_b.pdf
+logo_sna.png
+8_sna_blanco.png
